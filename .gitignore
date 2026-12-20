@@ -17,3 +17,5 @@ test.txt
 test.json
 .pytest_cache
 readme_private.txt
+errors.py
+
