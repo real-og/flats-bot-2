@@ -3,6 +3,9 @@ import psycopg2.extras
 from typing import List, Literal
 import os
 import json
+from dotenv import load_dotenv
+
+load_dotenv()
 
 
 class Database(object):

@@ -4,6 +4,9 @@ from aiogram.contrib.fsm_storage.redis import RedisStorage2
 import logging
 import os
 import sys
+from dotenv import load_dotenv
+
+load_dotenv()
 
 
 logging.basicConfig(level=logging.INFO, filename="src/service/errors.log",
