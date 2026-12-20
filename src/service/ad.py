@@ -11,6 +11,9 @@ from dataclasses import dataclass
 from src.shared.db import get_active_users
 from src.shared.logic import is_comparable
 import os
+from dotenv import load_dotenv
+
+load_dotenv()
 
 BOT_TOKEN = str(os.environ.get("BOT_TOKEN"))
 # PROXY = str(os.environ.get("PROXY"))
